@@ -80,7 +80,7 @@ You can do this test indoors.
 
 With a Piksi connected to your ROS computer, start piksi_console and put the Piksi into simulation mode. Observe the simulated vehicle path on the baseline tab as shown below.
 
-[Image]
+![Baseline tab](https://docs.swiftnav.com/w/images/thumb/7/73/Baseline3.png/800px-Baseline3.png)
 
 ##### 5.1.2 Start the ROS Driver & Diagnostics
 
