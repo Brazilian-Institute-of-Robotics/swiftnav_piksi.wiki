@@ -65,12 +65,12 @@ catkin_make
 
 #### 4.3 Build and Install the Piksi Console
 
-The Piksi console is an important utility for verifying correct operation of Piksi, and for monitoring it. To run on Ubuntu, it must be built from source. Follow these instructions to build and install the Piksi Console.
+The Piksi console is an important utility for verifying correct operation of Piksi, and for monitoring it. To run on Ubuntu, it must be built from source. Follow [these instructions](http://docs.swiftnav.com/wiki/HOW-TO:_Running_the_Piksi_Console_from_source) to build and install the Piksi Console.
 
 
 ### 5. Running Piksi with ROS
 
-Follow the steps in the Piksi User Getting Started guide. After doing so, you will know how to use the Piksi Console to run Piksi in simulation mode (can be done indoors) and also how to make it report the rtk position of the rover relative to the base station (must be done outdoors).
+Follow the steps in the [Piksi User Getting Started guide](http://docs.swiftnav.com/wiki/Piksi_User_Getting_Started_Guide). After doing so, you will know how to use the Piksi Console to run Piksi in simulation mode (can be done indoors) and also how to make it report the rtk position of the rover relative to the base station (must be done outdoors).
 
 #### 5.1 Simulation Mode with rviz
 
